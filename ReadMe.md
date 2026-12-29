@@ -7,27 +7,31 @@
 Repository Structure
 
 SecurePrintGuard/
+## Repository Structure
+
+```text
+SecurePrintGuard/
 ├── docs/
-│ ├── images/
-│ │ ├── monitor_spooler_demo.png
-│ │ ├── image_8059e2.png
-│ │ ├── image_82bdc8.png
-│ │ └── printservice-log-enabled.png
-│ └── threat-model.md # Threat model and attack surface notes
+│   ├── images/
+│   │   ├── monitor_spooler_demo.png
+│   │   ├── image_8059e2.png
+│   │   ├── image_82bdc8.png
+│   │   └── printservice-log-enabled.png
+│   └── threat-model.md            # Threat model and attack surface notes
 ├── logs/
-│ └── sample_alerts.json # Sanitized sample alert fixtures (307, 316, 800)
+│   └── sample_alerts.json         # Sanitized sample alert fixtures (307, 316, 800)
 ├── scripts/
-│ ├── **init**.py
-│ ├── harden_print_gpo.ps1 # Hardening script (Admin guard + -WhatIf)
-│ ├── rollback_print_gpo.ps1 # Rollback script (Admin guard + -WhatIf)
-│ └── monitor_spooler.py # Live PrintService/Operational XML monitor
+│   ├── __init__.py
+│   ├── harden_print_gpo.ps1       # Hardening script (Admin guard + -WhatIf)
+│   ├── rollback_print_gpo.ps1     # Rollback script (Admin guard + -WhatIf)
+│   └── monitor_spooler.py         # Live PrintService/Operational XML monitor
 ├── tests/
-│ └── test_monitor_spooler.py # Unit tests covering 307, 316, 800 & error handling
+│   └── test_monitor_spooler.py    # Unit tests covering 307, 316, 800 & error handling
 ├── .gitignore
 ├── LICENSE
 ├── README.md
 └── requirements.txt
-
+```
 **SecurePrintGuard** is a lightweight, local-first Windows Print Spooler hardening and detection project built with PowerShell and Python (`wevtutil` XML polling). It helps defenders reduce Print Spooler attack surface via Group Policy–equivalent registry controls and monitor `Microsoft-Windows-PrintService/Operational` for high-signal print events (**307**, **316**, and **800**).
 
 ---
