@@ -1,0 +1,31 @@
+[
+  {
+    "event_id": 307,
+    "severity": "INFO",
+    "timestamp": "2026-12-28T14:22:10Z",
+    "host": "WKSTN-LAB-01",
+    "user": "LAB\\analyst",
+    "printer": "Office-MFP-01",
+    "source_ip": "192.0.2.15",
+    "summary": "Document printed successfully (baseline activity)."
+  },
+  {
+    "event_id": 316,
+    "severity": "HIGH",
+    "timestamp": "2026-12-28T14:25:42Z",
+    "host": "WKSTN-LAB-01",
+    "user": "LAB\\standard_user",
+    "driver": "Generic-Print-Driver-x64",
+    "source_ip": "198.51.100.24",
+    "summary": "Printer driver installation attempted from non-admin context."
+  },
+  {
+    "event_id": 800,
+    "severity": "MEDIUM",
+    "timestamp": "2026-12-28T14:27:05Z",
+    "host": "WKSTN-LAB-01",
+    "user": "LAB\\standard_user",
+    "share": "\\\\198.51.100.24\\SharedPrinter",
+    "summary": "New network printer connection established."
+  }
+]
